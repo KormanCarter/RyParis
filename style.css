@@ -1,0 +1,19 @@
+.navbar {
+  background-color: rgb(235, 165, 2) !important;
+  border-bottom: 3px solid rgb(255, 255, 255) !important;
+  width: 100%;
+}
+
+iframe {
+  position: fixed;
+  border: none;
+  width: 100%; /* adjust as needed */
+  height: auto; /* fits navbar height */
+  justify-content: flex-start !important;
+  align-content: flex-start !important;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}/*# sourceMappingURL=style.css.map */
