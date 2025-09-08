@@ -1,6 +1,5 @@
 .navbar {
   background-color: rgb(235, 165, 2) !important;
-  border-bottom: 3px solid rgb(255, 255, 255) !important;
   width: 100%;
 }
 
@@ -16,4 +15,11 @@ iframe {
 body {
   margin: 0;
   padding: 0;
+}
+
+body {
+  background-image: url(hero-image.jpg);
+  background-position: center 10%;
+  background-size: cover;
+  background-repeat: no-repeat;
 }/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,21 @@
+.navbar {
+  background-color: rgb(235, 165, 2) !important;
+  width: 100%;
+}
+
+iframe {
+  position: fixed;
+  border: none;
+  width: 100%; /* adjust as needed */
+  height: auto; /* fits navbar height */
+  justify-content: flex-start !important;
+  align-content: flex-start !important;
+}
+
+body {
+  background-image: url(burger-hero.jpg);
+  background-position: top center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-top: 0;
+}/*# sourceMappingURL=s.css.map */
